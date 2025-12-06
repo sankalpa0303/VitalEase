@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VitalEase</string>
+    <string name="tagline">Track, Smile, Hydrate — with ease.</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_mood">Mood</string>
+    <string name="nav_hydration">Hydration</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Habits -->
+    <string name="habits_title">Daily Habits</string>
+    <string name="add_habit">Add Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="habit_name">Habit Name</string>
+    <string name="habit_description">Description (optional)</string>
+    <string name="habit_icon">Choose Icon</string>
+    <string name="save_habit">Save Habit</string>
+    <string name="delete_habit">Delete Habit</string>
+    <string name="habit_detail">Habit Details</string>
+    <string name="habit_history">History</string>
+    <string name="today_progress">Today\'s Progress</string>
+    <string name="streak">Streak</string>
+    <string name="total_completions">Total Completions</string>
+    <string name="days">days</string>
+    <string name="completed">Completed</string>
+
+    <!-- Mood -->
+    <string name="mood_title">Mood Journal</string>
+    <string name="add_mood">Add Mood Entry</string>
+    <string name="how_feeling">How are you feeling?</string>
+    <string name="mood_note">Add a note (optional)</string>
+    <string name="save_mood">Save Mood</string>
+    <string name="mood_detail">Mood Details</string>
+    <string name="mood_chart">Mood Trends</string>
+    <string name="mood_calendar">Calendar View</string>
+    <string name="select_emoji">Select an emoji</string>
+    <string name="past_7_days">Past 7 Days</string>
+    <string name="past_30_days">Past 30 Days</string>
+    <string name="hello_sankalpa">hello_sankalpa</string>
+    <string name="create_new_habit_subtitle">Create a new habit to track your progress</string>
+    <string name="selected_icon">Selected Icon</string>
+    <string name="choose_icon_hint">Choose an icon that represents your habit</string>
+    <string name="default_icon">🎯</string>
+    <string name="selected">Selected:</string>
+    <string name="target_icon">🎯</string>
+
+    <string name="history_information">History information</string>
+    <string name="progress_status">3 / 5 completed (60%)</string>
+    <string name="no_habits_yet">No habits yet.\nTap + to add your first habit!</string>
+
+
+
+    <!-- Hydration -->
+    <string name="hydration_title">Hydration Tracker</string>
+    <string name="daily_goal">Daily Goal</string>
+    <string name="set_reminder">Set Reminder</string>
+    <string name="reminder_interval">Reminder Interval</string>
+    <string name="minutes">minutes</string>
+    <string name="log_water">Log Water</string>
+    <string name="hydration_history">History</string>
+    <string name="view_chart">View Chart</string>
+    <string name="ml">ml</string>
+    <string name="glasses">glasses</string>
+    <string name="notification_title">💧 Time to drink water!</string>
+    <string name="notification_message">Stay hydrated and healthy</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="today_overview">Today\'s Overview</string>
+    <string name="habits_completed">Habits Completed</string>
+    <string name="water_intake">Water Intake</string>
+    <string name="current_mood">Current Mood</string>
+    <string name="share_summary">Share Weekly Summary</string>
+    <string name="reset_done">Progress reset successfully ✅</string>
+    <string name="add_moods">Add new mood</string>
+    <string name="profile">Profile</string>
+    <string name="profile_picture">Profile picture</string>
+
+
+
+
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="theme">Theme</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="light_mode">Light Mode</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="notifications">Notifications</string>
+    <string name="notification_settings">Notification Settings</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="close">Close</string>
+    <string name="confirm">Confirm</string>
+    <string name="back">Back</string>
+    <string name="no_data">No data available</string>
+    <string name="loading">Loading…</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+
+    <!-- Messages -->
+    <string name="habit_added">Habit added successfully</string>
+    <string name="habit_updated">Habit updated successfully</string>
+    <string name="habit_deleted">Habit deleted</string>
+    <string name="mood_added">Mood entry saved</string>
+    <string name="mood_deleted">Mood entry deleted</string>
+    <string name="water_logged">Water intake logged</string>
+    <string name="reminder_set">Reminder set successfully</string>
+    <string name="delete_confirmation">Are you sure you want to delete?</string>
+    <string name="min_interval_applied">Minimum interval is 15 minutes; adjusted.</string>
+    <string name="notification_permission_denied">Notification permission denied. Reminders may be muted.</string>
+    <string name="enable_exact_alarms_hint">Please enable "Alarms &amp; reminders" for exact timing in system settings.</string>
+
+    <!-- About -->
+    <string name="about_description">VitalEase is your daily wellness companion. Track habits, log moods, and stay hydrated — all in one beautiful app.</string>
+    <string name="developed_by">Developed with ❤️</string>
+    <string name="sankalpa">sankalpa</string>
+    <string name="wave">👋</string>
+    <string name="track_your_mood_and_emotions">Track your mood and emotions</string>
+    <string name="Smile">😊</string>
+    <string name="happy">Happy</string>
+    <string name="how_are_you_feeling">HOW ARE YOU FEELING?</string>
+    <string name="down">Down</string>
+    <string name="sad">Sad</string>
+    <string name="neutral">Neutral</string>
+    <string name="excited">Excited</string>
+    <string name="angry">Angry</string>
+    <string name="tired">Tired</string>
+    <string name="party">Party</string>
+    <string name="anxious">Anxious</string>
+    <string name="calm">Calm</string>
+    <string name="add_a_note_optional">ADD A NOTE (OPTIONAL)</string>
+    <string name="what_s_on_your_mind_share_your_thoughts">What\'s on your mind? Share your thoughts...</string>
+    <string name="mood_tip">Mood Tip</string>
+    <string name="date">date</string>
+    <string name="_5_day_streak">🔥 5 day streak</string>
+    <string name="morning_exercise">Morning Exercise</string>
+    <string name="eee">🎯</string>
+    <string name="my_food_managament">My food Managament</string>
+    <string name="exercise">Exercise</string>
+</resources>

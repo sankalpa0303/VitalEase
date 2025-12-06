@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary Colors - Green Theme -->
+    <color name="primary">#20CACA</color>
+    <color name="primary_dark">#6BE24A</color>
+<!--    <color name="primary_light">#6BE24A</color>-->
+
+    <!-- Material style compat -->
+    <color name="colorPrimary">#20CACA</color>
+    <color name="colorPrimaryDark">#57B358</color>
+    <color name="colorAccent">#6CCF68</color>
+
+    <!-- Backgrounds -->
+    <color name="backgroundLight">#FFFFFF</color> <!-- legacy -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="background_dark">#1A1A1A</color>
+
+    <!-- Cards -->
+    <color name="cardBackground">#FFFFFF</color> <!-- legacy -->
+    <color name="card_light">#FFFFFF</color>
+    <color name="card_dark">#2C2C2C</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#333333</color> <!-- legacy -->
+    <color name="textSecondary">#888888</color> <!-- legacy -->
+
+    <color name="text_primary_light">#212529</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_light">#6C757D</color>
+    <color name="text_secondary_dark">#ADB5BD</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_green">#6BE24A</color>
+    <color name="accent_yellow">#6BE24A</color>
+    <color name="accent_orange">#6BE24A</color>
+    <color name="accent_purple">#6BE24A</color>
+
+    <!-- Status Colors -->
+    <color name="success">#6BE24A</color>
+    <color name="warning">#FFC107</color>
+    <color name="error">#DC3545</color>
+    <color name="info">#17A2B8</color>
+
+    <!-- Mood Colors -->
+    <color name="mood_great">#10B981</color>
+    <color name="mood_good">#3B82F6</color>
+    <color name="mood_okay">#F59E0B</color>
+    <color name="mood_bad">#EF4444</color>
+    <color name="mood_terrible">#8B5CF6</color>
+
+    <!-- System Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Icon background tints (light mode) -->
+    <color name="icon_bg_blue">#E3F2FD</color>
+    <color name="icon_bg_purple">#F0F4FF</color>
+    <color name="icon_bg_green">#E8F5E9</color>
+    <color name="icon_bg_light_blue">#E1F5FE</color>
+    <color name="icon_bg_orange">#FFF3E0</color>
+
+    <!-- Hardcoded text colors for migration -->
+    <color name="text_666">#666666</color>
+    <color name="text_555">#555555</color>
+    <color name="text_777">#777777</color>
+    <color name="text_000">#000000</color>
+
+</resources>

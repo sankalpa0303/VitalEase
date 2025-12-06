@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@drawable/ic_dashboard"
+        android:title="@string/nav_dashboard" />
+
+    <item
+        android:id="@+id/habitsListFragment"
+        android:icon="@drawable/ic_habits"
+        android:title="@string/nav_habits" />
+
+    <item
+        android:id="@+id/moodListFragment"
+        android:icon="@drawable/ic_mood"
+        android:title="@string/nav_mood" />
+
+    <item
+        android:id="@+id/hydrationHomeFragment"
+        android:icon="@drawable/ic_water"
+        android:title="@string/nav_hydration" />
+
+    <item
+        android:id="@+id/exerciseFragment"
+        android:icon="@drawable/ic_exe"
+        android:title="Exercise" />
+
+
+</menu>

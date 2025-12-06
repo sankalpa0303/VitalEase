@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode overrides -->
+    <color name="background_light">#000000</color>
+    <color name="cardBackground">#2C2C2C</color>
+    <color name="card_light">#2C2C2C</color>
+
+    <color name="textPrimary">#FFFFFF</color>
+    <color name="textSecondary">#ADB5BD</color>
+    <color name="text_primary_light">#FFFFFF</color>
+    <color name="text_secondary_light">#ADB5BD</color>
+
+    <!-- If any component relies on these explicit dark variants, keep them aligned -->
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#ADB5BD</color>
+</resources>

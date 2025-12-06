@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/landingPage1Fragment">
+
+    <!-- Dashboard -->
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.vitalease.ui.dashboard.DashboardFragment"
+        android:label="@string/nav_dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_share"
+            app:destination="@id/shareSummaryFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_dashboard_to_foodManagementFragment"
+            app:destination="@id/foodManagementFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/shareSummaryFragment"
+        android:name="com.example.vitalease.ui.dashboard.ShareSummaryFragment"
+        android:label="Share Summary" />
+
+    <!-- Habits -->
+    <fragment
+        android:id="@+id/habitsListFragment"
+        android:name="com.example.vitalease.ui.habits.HabitsListFragment"
+        android:label="@string/nav_habits">
+        <action
+            android:id="@+id/action_habits_to_add"
+            app:destination="@id/addHabitFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_habits_to_detail"
+            app:destination="@id/habitDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addHabitFragment"
+        android:name="com.example.vitalease.ui.habits.AddHabitFragment"
+        android:label="@string/add_habit" />
+
+    <fragment
+        android:id="@+id/editHabitFragment"
+        android:name="com.example.vitalease.ui.habits.EditHabitFragment"
+        android:label="@string/edit_habit">
+        <argument
+            android:name="habitId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/habitDetailFragment"
+        android:name="com.example.vitalease.ui.habits.HabitDetailFragment"
+        android:label="@string/habit_detail">
+        <argument
+            android:name="habitId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_detail_to_edit"
+            app:destination="@id/editHabitFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_detail_to_history"
+            app:destination="@id/habitHistoryFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/habitHistoryFragment"
+        android:name="com.example.vitalease.ui.habits.HabitHistoryFragment"
+        android:label="@string/habit_history">
+        <argument
+            android:name="habitId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Mood -->
+    <fragment
+        android:id="@+id/moodListFragment"
+        android:name="com.example.vitalease.ui.mood.MoodListFragment"
+        android:label="@string/nav_mood">
+        <action
+            android:id="@+id/action_mood_to_add"
+            app:destination="@id/addMoodFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_mood_to_detail"
+            app:destination="@id/moodDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_mood_to_chart"
+            app:destination="@id/moodChartFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_mood_to_calendar"
+            app:destination="@id/moodCalendarFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addMoodFragment"
+        android:name="com.example.vitalease.ui.mood.AddMoodFragment"
+        android:label="@string/add_mood" />
+
+    <fragment
+        android:id="@+id/moodDetailFragment"
+        android:name="com.example.vitalease.ui.mood.MoodDetailFragment"
+        android:label="@string/mood_detail">
+        <argument
+            android:name="moodId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/moodChartFragment"
+        android:name="com.example.vitalease.ui.mood.MoodChartFragment"
+        android:label="@string/mood_chart" />
+
+    <fragment
+        android:id="@+id/moodCalendarFragment"
+        android:name="com.example.vitalease.ui.mood.MoodCalendarFragment"
+        android:label="@string/mood_calendar" />
+
+    <!-- Hydration -->
+    <fragment
+        android:id="@+id/hydrationHomeFragment"
+        android:name="com.example.vitalease.ui.hydration.HydrationHomeFragment"
+        android:label="@string/nav_hydration">
+        <action
+            android:id="@+id/action_hydration_to_reminder"
+            app:destination="@id/setReminderFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_hydration_to_history"
+            app:destination="@id/hydrationHistoryFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_hydration_to_notification_settings"
+            app:destination="@id/notificationSettingsFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_hydration_to_chart"
+            app:destination="@id/hydrationChartFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/setReminderFragment"
+        android:name="com.example.vitalease.ui.hydration.SetReminderFragment"
+        android:label="@string/set_reminder" />
+
+    <fragment
+        android:id="@+id/hydrationHistoryFragment"
+        android:name="com.example.vitalease.ui.hydration.HydrationHistoryFragment"
+        android:label="@string/hydration_history" />
+
+    <fragment
+        android:id="@+id/notificationSettingsFragment"
+        android:name="com.example.vitalease.ui.hydration.NotificationSettingsFragment"
+        android:label="@string/notification_settings" />
+
+    <fragment
+        android:id="@+id/hydrationChartFragment"
+        android:name="com.example.vitalease.ui.hydration.HydrationChartFragment"
+        android:label="Hydration Chart" />
+
+    <!-- Settings -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.vitalease.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings">
+        <action
+            android:id="@+id/action_settings_to_theme"
+            app:destination="@id/themeFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_settings_to_about"
+            app:destination="@id/aboutFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/themeFragment"
+        android:name="com.example.vitalease.ui.settings.ThemeFragment"
+        android:label="@string/theme" />
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.vitalease.ui.settings.AboutFragment"
+        android:label="@string/about" />
+
+    <!-- Food Management -->
+    <fragment
+        android:id="@+id/foodManagementFragment"
+        android:name="com.example.vitalease.ui.food.FoodManagementFragment"
+        android:label="Food Management">
+        <action
+            android:id="@+id/action_foodManagementFragment_to_addMealFragment"
+            app:destination="@id/addMealFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addMealFragment"
+        android:name="com.example.vitalease.ui.food.AddMealFragment"
+        android:label="Add Meal">
+        <argument
+            android:name="mealType"
+            app:argType="string" />
+        <argument
+            android:name="meal"
+            app:argType="com.example.vitalease.models.Meal"
+            app:nullable="true" />
+    </fragment>
+
+    <!-- Landing Pages -->
+    <fragment
+        android:id="@+id/landingPage1Fragment"
+        android:name="com.example.vitalease.ui.landing.LandingPage1Fragment"
+        android:label="Welcome">
+        <action
+            android:id="@+id/action_landingPage1Fragment_to_landingPage2Fragment"
+            app:destination="@id/landingPage2Fragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/landingPage2Fragment"
+        android:name="com.example.vitalease.ui.landing.LandingPage2Fragment"
+        android:label="Features">
+        <action
+            android:id="@+id/action_landingPage2Fragment_to_landingPage3Fragment"
+            app:destination="@id/landingPage3Fragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/landingPage3Fragment"
+        android:name="com.example.vitalease.ui.landing.LandingPage3Fragment"
+        android:label="Get Started">
+        <action
+            android:id="@+id/action_landingPage3Fragment_to_signInFragment"
+            app:destination="@id/signInFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <!-- Auth -->
+    <fragment
+        android:id="@+id/signInFragment"
+        android:name="com.example.vitalease.ui.auth.SignInFragment"
+        android:label="Sign In">
+        <action
+            android:id="@+id/action_signInFragment_to_signUpFragment"
+            app:destination="@id/signUpFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_signInFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.example.vitalease.ui.auth.SignUpFragment"
+        android:label="Sign Up">
+        <action
+            android:id="@+id/action_signUpFragment_to_signInFragment"
+            app:destination="@id/signInFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/exerciseFragment"
+        android:name="com.example.vitalease.ui.exercise.ExerciseFragment"
+        android:label="Exercise Tracker">
+        <action
+            android:id="@+id/action_exerciseFragment_to_addExerciseFragment"
+            app:destination="@id/addExerciseFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addExerciseFragment"
+        android:name="com.example.vitalease.ui.exercise.AddExerciseFragment"
+        android:label="Add Exercise" />
+
+
+
+
+</navigation>
